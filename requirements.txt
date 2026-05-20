@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+pyautogui
+customtkinter
+screen-brightness-control
+pycaw
+comtypes
+numpy
+Pillow
+matplotlib
